@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adithya Nair | Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+
+        .section-title {
+            @apply text-3xl font-bold text-slate-100 mb-8 text-center;
+        }
+
+        .card {
+            @apply bg-slate-800 rounded-xl p-6 border border-slate-700 hover:border-cyan-500 transition-all duration-300;
+        }
+    </style>
+</head>
+
+<body class="bg-slate-900 text-slate-300">
+
+    <!-- Header -->
+    <header class="bg-slate-900/70 backdrop-blur-lg sticky top-0 z-50 border-b border-slate-800">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#" class="text-2xl font-bold text-white">Adithya Nair</a>
+            <div class="hidden md:flex space-x-6 items-center">
+                <a href="#about" class="hover:text-cyan-400 transition-colors">About</a>
+                <a href="#experience" class="hover:text-cyan-400 transition-colors">Experience</a>
+                <a href="#projects" class="hover:text-cyan-400 transition-colors">Projects</a>
+                <a href="#publications" class="hover:text-cyan-400 transition-colors">Publications</a>
+                <a href="#contact"
+                    class="bg-cyan-600 hover:bg-cyan-700 text-white font-medium py-2 px-4 rounded-lg transition-colors">Contact</a>
+            </div>
+            <button id="mobile-menu-button" class="md:hidden text-white">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24"
+                    stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7" />
+                </svg>
+            </button>
+        </nav>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden px-6 pb-4 space-y-2">
+            <a href="#about" class="block hover:text-cyan-400 transition-colors">About</a>
+            <a href="#experience" class="block hover:text-cyan-400 transition-colors">Experience</a>
+            <a href="#projects" class="block hover:text-cyan-400 transition-colors">Projects</a>
+            <a href="#publications" class="block hover:text-cyan-400 transition-colors">Publications</a>
+            <a href="#contact"
+                class="block bg-cyan-600 hover:bg-cyan-700 text-white font-medium py-2 px-4 rounded-lg transition-colors text-center">Contact</a>
+        </div>
+    </header>
+
+    <main class="container mx-auto px-6 py-12">
+
+        <!-- Hero Section -->
+        <section id="hero" class="text-center py-20">
+            <h1 class="text-5xl md:text-6xl font-extrabold text-white leading-tight mb-4">Adithya Nair</h1>
+            <p class="text-xl md:text-2xl text-cyan-400 font-medium mb-8">Ph.D. Student in Electrical and Computer
+                Engineering</p>
+            <p class="max-w-3xl mx-auto text-lg text-slate-400 mb-10">
+                Passionate researcher specializing in renewable energy, power systems, and machine learning applications
+                to create smarter, more efficient energy grids.
+            </p>
+            <a href="#projects"
+                class="bg-slate-800 border border-slate-700 hover:bg-slate-700 text-white font-bold py-3 px-8 rounded-lg transition-all duration-300">
+                View My Work
+            </a>
+        </section>
+
+        <!-- About / Education Section -->
+        <section id="about" class="py-16">
+            <h2 class="section-title">About Me</h2>
+            <div class="grid md:grid-cols-5 gap-10 items-start">
+                <div class="md:col-span-3">
+                    <p class="mb-6 text-lg">
+                        I am a Ph.D. student at New Mexico State University's Klipsch School of Electrical and Computer
+                        Engineering. My research focuses on critical challenges in modern power systems, including
+                        distribution planning, transformer lifetime management, and the integration of machine learning and
+                        deep reinforcement learning for grid optimization and safety.
+                    </p>
+                    <p class="text-lg">
+                        With a background in Renewable Energy Technologies and a passion for sustainability, I am dedicated
+                        to developing innovative solutions for district-scale building energy management and rural
+                        electrification.
+                    </p>
+                </div>
+                <div class="md:col-span-2">
+                    <div class="card">
+                        <h3 class="text-xl font-bold text-white mb-4">Education</h3>
+                        <ul class="space-y-4">
+                            <li>
+                                <p class="font-semibold text-slate-100">New Mexico State University</p>
+                                <p class="text-sm">Ph.D. in Electrical & Computer Engineering</p>
+                            </li>
+                            <li>
+                                <p class="font-semibold text-slate-100">University of New Mexico</p>
+                                <p class="text-sm">Graduate Exchange Student, ECE</p>
+                            </li>
+                            <li>
+                                <p class="font-semibold text-slate-100">Amrita Vishwa Vidyapeetham</p>
+                                <p class="text-sm">M.Tech in Renewable Energy Technologies</p>
+                            </li>
+                            <li>
+                                <p class="font-semibold text-slate-100">NSS College Of Engineering</p>
+                                <p class="text-sm">B.Tech in Electrical & Electronics Engineering</p>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- Experience Section -->
+        <section id="experience" class="py-16">
+            <h2 class="section-title">Professional Experience</h2>
+            <div class="max-w-4xl mx-auto space-y-8">
+                <div class="card">
+                    <div class="flex justify-between items-start">
+                        <div>
+                            <h3 class="text-xl font-bold text-white">Graduate PhD Intern</h3>
+                            <p class="text-cyan-400">National Renewable Energy Laboratory (NREL)</p>
+                        </div>
+                        <span class="text-sm text-slate-400">Jun 2025 – Aug 2025</span>
+                    </div>
+                    <p class="mt-4">Member of the District Scale Building Energy Team, contributing to large-scale
+                        energy modeling and analysis.</p>
+                </div>
+                <div class="card">
+                    <div class="flex justify-between items-start">
+                        <div>
+                            <h3 class="text-xl font-bold text-white">Research Assistant</h3>
+                            <p class="text-cyan-400">New Mexico State University</p>
+                        </div>
+                        <span class="text-sm text-slate-400">Aug 2022 – Present</span>
+                    </div>
+                    <p class="mt-4">Conducting distribution planning analyses, transformer lifetime management through
+                        load optimization, and integrating machine learning and DRL techniques for power system
+                        analysis.</p>
+                </div>
+                <div class="card">
+                    <div class="flex justify-between items-start">
+                        <div>
+                            <h3 class="text-xl font-bold text-white">Project Assistant</h3>
+                            <p class="text-cyan-400">National Institute of Wind Energy (NIWE)</p>
+                        </div>
+                        <span class="text-sm text-slate-400">Sep 2021 – Mar 2022</span>
+                    </div>
+                    <p class="mt-4">Collaborated on project analysis for rural electrification and battery optimization,
+                        resulting in a published conference paper.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Technical Skills Section -->
+        <section id="skills" class="py-16">
+            <h2 class="section-title">Technical Skills</h2>
+            <div class="max-w-5xl mx-auto text-center">
+                <div class="flex flex-wrap justify-center gap-4">
+                    <span
+                        class="bg-slate-800 text-cyan-300 text-sm font-medium px-4 py-2 rounded-full">Python</span>
+                    <span class="bg-slate-800 text-cyan-300 text-sm font-medium px-4 py-2 rounded-full">Deep
+                        Learning</span>
+                    <span
+                        class="bg-slate-800 text-cyan-300 text-sm font-medium px-4 py-2 rounded-full">Machine
+                        Learning</span>
+                    <span
+                        class="bg-slate-800 text-cyan-300 text-sm font-medium px-4 py-2 rounded-full">OpenDSS</span>
+                    <span class="bg-slate-800 text-cyan-300 text-sm font-medium px-4 py-2 rounded-full">CYME</span>
+                    <span class="bg-slate-800 text-cyan-300 text-sm font-medium px-4 py-2 rounded-full">MATLAB</span>
+                    <span class="bg-slate-800 text-cyan-300 text-sm font-medium px-4 py-2 rounded-full">PSSE</span>
+                    <span class="bg-slate-800 text-cyan-300 text-sm font-medium px-4 py-2 rounded-full">Linux</span>
+                    <span class="bg-slate-800 text-cyan-300 text-sm font-medium px-4 py-2 rounded-full">SAM</span>
+                    <span class="bg-slate-800 text-cyan-300 text-sm font-medium px-4 py-2 rounded-full">HOMER
+                        Pro</span>
+                    <span class="bg-slate-800 text-cyan-300 text-sm font-medium px-4 py-2 rounded-full">DIgSilent
+                        PowerFactory</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="py-16">
+            <h2 class="section-title">Featured Projects</h2>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="card">
+                    <h3 class="text-xl font-bold text-white mb-2">Predictive Transformer Management</h3>
+                    <p class="text-sm mb-4">Analyzed harmonic impact on transformers and implemented ML for predictive
+                        maintenance strategies.</p>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="text-xs bg-slate-700 text-cyan-300 px-2 py-1 rounded">OpenDSS</span>
+                        <span class="text-xs bg-slate-700 text-cyan-300 px-2 py-1 rounded">Python</span>
+                    </div>
+                </div>
+                <div class="card">
+                    <h3 class="text-xl font-bold text-white mb-2">Safety in Deep Reinforcement Learning</h3>
+                    <p class="text-sm mb-4">Applied DRL to grid applications (voltage control) with safety mechanisms
+                        using certified barrier functions.</p>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="text-xs bg-slate-700 text-cyan-300 px-2 py-1 rounded">Python</span>
+                        <span class="text-xs bg-slate-700 text-cyan-300 px-2 py-1 rounded">OpenDSS</span>
+                        <span class="text-xs bg-slate-700 text-cyan-300 px-2 py-1 rounded">DRL</span>
+                    </div>
+                </div>
+                <div class="card">
+                    <h3 class="text-xl font-bold text-white mb-2">Virtual Power Plant</h3>
+                    <p class="text-sm mb-4">M.Tech project focused on maintaining power balance using a Technical VPP
+                        with renewable generation and BESS.</p>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="text-xs bg-slate-700 text-cyan-300 px-2 py-1 rounded">DIgSilent</span>
+                        <span class="text-xs bg-slate-700 text-cyan-300 px-2 py-1 rounded">Python</span>
+                    </div>
+                </div>
+                 <div class="card">
+                    <h3 class="text-xl font-bold text-white mb-2">Optimization & Load Forecasting</h3>
+                    <p class="text-sm mb-4">Developed load forecasting models and implemented MPC algorithms for peak shaving and valley filling.</p>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="text-xs bg-slate-700 text-cyan-300 px-2 py-1 rounded">Python</span>
+                        <span class="text-xs bg-slate-700 text-cyan-300 px-2 py-1 rounded">OpenDSS</span>
+                         <span class="text-xs bg-slate-700 text-cyan-300 px-2 py-1 rounded">Linear Programming</span>
+                    </div>
+                </div>
+                 <div class="card">
+                    <h3 class="text-xl font-bold text-white mb-2">AgroPhotovoltaic's Application Analysis</h3>
+                    <p class="text-sm mb-4">Developed shading analysis methods to optimize solar panel placement, improving plant growth and cattle productivity.</p>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="text-xs bg-slate-700 text-cyan-300 px-2 py-1 rounded">SAM</span>
+                        <span class="text-xs bg-slate-700 text-cyan-300 px-2 py-1 rounded">Helioscope</span>
+                        <span class="text-xs bg-slate-700 text-cyan-300 px-2 py-1 rounded">CAD</span>
+                    </div>
+                </div>
+                <div class="card">
+                    <h3 class="text-xl font-bold text-white mb-2">Optimization for Rural Electrification</h3>
+                    <p class="text-sm mb-4">Planned electrification for an unelectrified village using renewables and BESS, analyzed with HOMER software.</p>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="text-xs bg-slate-700 text-cyan-300 px-2 py-1 rounded">HOMER</span>
+                        <span class="text-xs bg-slate-700 text-cyan-300 px-2 py-1 rounded">SAM</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Publications Section -->
+        <section id="publications" class="py-16">
+            <h2 class="section-title">Publications</h2>
+            <div class="max-w-4xl mx-auto space-y-6">
+                <div class="bg-slate-800/50 rounded-lg p-4">
+                    <p class="font-semibold text-slate-100">"Optimal Sizing of Hybrid PV-BESS based Residential
+                        Microgrid for Rural Electrification"</p>
+                    <p class="text-sm text-slate-400">IEEE Students Conference on Engineering and Systems (SCES), 2022.
+                    </p>
+                </div>
+                <div class="bg-slate-800/50 rounded-lg p-4">
+                    <p class="font-semibold text-slate-100">"Energy Audit in an Urban Indian Residential Community-A Case
+                        Study"</p>
+                    <p class="text-sm text-slate-400">Third International Conference on Intelligent Computing
+                        Instrumentation and Control Technologies (ICICICT), 2022.</p>
+                </div>
+                 <div class="bg-slate-800/50 rounded-lg p-4">
+                    <p class="font-semibold text-slate-100">"Energy audit in an apartment complex in India A case study"</p>
+                    <p class="text-sm text-slate-400">IEEE Renewable Energy and Sustainable E-Mobility Conference (RESEM), 2023.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="py-16 text-center">
+            <h2 class="section-title">Get In Touch</h2>
+            <p class="max-w-2xl mx-auto text-lg mb-8">
+                I'm always open to discussing new research, projects, or collaboration opportunities. Feel free to
+                reach out!
+            </p>
+            <div class="flex justify-center items-center space-x-8">
+                <a href="mailto:email2adithya@gmail.com"
+                    class="flex items-center space-x-2 hover:text-cyan-400 transition-colors">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                        class="feather feather-mail">
+                        <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                        <polyline points="22,6 12,13 2,6"></polyline>
+                    </svg>
+                    <span>email2adithya@gmail.com</span>
+                </a>
+                <a href="https://linkedin.com/in/adithyanair123" target="_blank" rel="noopener noreferrer"
+                    class="flex items-center space-x-2 hover:text-cyan-400 transition-colors">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                        class="feather feather-linkedin">
+                        <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                        <rect x="2" y="9" width="4" height="12"></rect>
+                        <circle cx="4" cy="4" r="2"></circle>
+                    </svg>
+                    <span>LinkedIn</span>
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-slate-900 border-t border-slate-800">
+        <div class="container mx-auto px-6 py-4 text-center text-slate-400 text-sm">
+            <p>&copy; 2024 Adithya Nair. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        mobileMenuButton.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+
+                // If it's a mobile menu link, close the menu
+                if (mobileMenu.contains(this) && !mobileMenu.classList.contains('hidden')) {
+                    mobileMenu.classList.add('hidden');
+                }
+
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+
+</body>
+
+</html>
